@@ -1,0 +1,13 @@
+import styles from './PostCard.module.css';
+
+const PostCard = ({post}) => {
+    return(
+        <div className={styles.post}>
+            <img className={styles.capa} src={`/assents/posts/${post.id}/capa.png`} alt='imagem capa'></img>
+            <h2 className={styles.titulo}>{post.titulo}</h2>
+            <button className={styles.botaoLer}>Ler</button>
+        </div>
+    )
+}
+
+export default PostCard
